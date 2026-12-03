@@ -3,7 +3,7 @@
 
 > *"This is a backup space intended for Ideas to innovate."*
 
-Benvenuto nel mio laboratorio digitale. Sono Based a **Milano** e **Lucerna** 🇮🇹 e mi dedico alla ricerca e allo sviluppo di soluzioni che esplorano il confine tra tecnologia emergente e applicazioni pratiche. Il mio obiettivo è trasformare idee complesse in prototipi funzionali.
+Benvenuto nel mio laboratorio digitale. Sono Based a **Milano** e **Lucerna**  e mi dedico alla ricerca e allo sviluppo di soluzioni che esplorano il confine tra tecnologia emergente e applicazioni pratiche. Il mio obiettivo è trasformare idee complesse in prototipi funzionali.
 
 ---
 
