@@ -1,6 +1,4 @@
-
-
-<!--# Ciao, sono SgtNesk! 👋
+# Ciao, sono SgtNesk! 👋
 ### Researcher, Innovator & "What's Next" Explorer 🚀
 
 > *"This is a backup space intended for Ideas to innovate."*
@@ -50,4 +48,4 @@ Sono sempre aperto a discutere di innovazione, GovTech, AI o nuove idee "fuori d
 - 🐦 **Twitter/X**: [@il-tuo-handle](https://twitter.com/il-tuo-handle)
 
 ---
-
+*💡 "L'innovazione è distinguere tra un leader e un follower." – Steve Jobs*
